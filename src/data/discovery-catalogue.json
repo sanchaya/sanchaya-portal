@@ -1,0 +1,464 @@
+{
+  "source": "https://github.com/sanchaya/sanchaya.github.io/blob/main/data.yml",
+  "sourceBlob": "18898a733162ccf62c78d44762411756f4c13e5e",
+  "sourceLicense": "CC-BY-SA-4.0",
+  "totalEntries": 196,
+  "candidates": [
+    {
+      "name": "Pada Sanchaya",
+      "url": "https://pada.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Fonts Sanchaya",
+      "url": "https://fonts.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Vachana Sanchaya",
+      "url": "https://vachana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Grantha",
+      "url": "https://grantha.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Yakshagana Books",
+      "url": "https://yakshagana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "O. L. N. Digital Books",
+      "url": "https://oln.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Pavem Digital Books",
+      "url": "https://pavem.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kasturi Magazines Archive",
+      "url": "https://kasturi.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "T. R. Anantaramu Books",
+      "url": "https://tra.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "GTN Digital Books",
+      "url": "https://gtn.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Havanur Digital Books",
+      "url": "https://havanur.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Galaganatha Sanchaya",
+      "url": "https://galaganatha.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Gandhi Sanchaya",
+      "url": "https://gandhi.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "C. P. Nagaraj Collection",
+      "url": "https://cpnagaraj.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kanavi Literary Collection",
+      "url": "https://kanavi.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "K. S. K. Collection",
+      "url": "https://ksk.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "K. V. Narayana Collection",
+      "url": "https://kvn.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "K. V. Subbanna Collection",
+      "url": "https://kvsubbanna.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "D. S. Nagabhushana Collection",
+      "url": "https://dsn.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Niranjana Sanchaya",
+      "url": "https://niranjana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "B. H. Sridhar Collection",
+      "url": "https://bhshridhar.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kaikini Literary Collection",
+      "url": "https://kaikini.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kadana Kuppe Collection",
+      "url": "https://kadanakuppe.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Basavaraja Swamy Collection",
+      "url": "https://basavarajaswamy.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Vijaya Subbaraj Collection",
+      "url": "https://vijayasubbaraj.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kamat Digitization Project",
+      "url": "https://kamat.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "A. P. Malathi Collection",
+      "url": "https://apmalathi.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Dr. M. Venkataswamy Collection",
+      "url": "https://mvenkataswamy.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "R. V. Bhandari Collection",
+      "url": "https://rvbhandari.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Dr. R. Lakshminarayana Collection",
+      "url": "https://rlakshminarayana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Marakini Collection",
+      "url": "https://marakini.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "P. V. Narayana Collection",
+      "url": "https://pvn.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Ramjan Darga Collection",
+      "url": "https://ramjandarga.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Shantanaik Collection",
+      "url": "https://shantanaik.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Savitha Nagabhushana Collection",
+      "url": "https://savitha.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Jayashri Sukale Collection",
+      "url": "https://jayashrisukale.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Padma Shreedhar Collection",
+      "url": "https://padmashreedhar.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Shirahatti Collection",
+      "url": "https://shirahatti.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "G. Krishnaappa Collection",
+      "url": "https://gkrishnappa.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Karmaveera Magazine Archive",
+      "url": "https://karmaveera.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Achala Magazine Archive",
+      "url": "https://achala.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Bhavana Magazine Archive",
+      "url": "https://bhavana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Antaranga Magazine Archive",
+      "url": "https://antaranga.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Bisilabadhuku Magazine Archive",
+      "url": "https://bisilabadhuku.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Deevatige Newspaper Archive",
+      "url": "https://deevatige.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Hosa Manushya Magazine Archive",
+      "url": "https://hosamanushya.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Hosatu Magazine Archive",
+      "url": "https://hosatu.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Honganasu Newsletter Archive",
+      "url": "https://honganasu.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kanaka Science Newsletter",
+      "url": "https://kanaka.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kuthuhali Science Magazine Archive",
+      "url": "https://kuthuhali.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Lochana Journal Archive",
+      "url": "https://lochana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Maathukathe Magazine Archive",
+      "url": "https://maathukathe.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Munjavu Newspaper Archive",
+      "url": "https://munjavu.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Naguva Nanda Weekly Archive",
+      "url": "https://naguvananda.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Samvaada Maasika Archive",
+      "url": "https://samvaada.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Sutra Science Monthly Archive",
+      "url": "https://sutra.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Ithihasa Darshana",
+      "url": "https://ithihasadarshana.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "K. U. Hampi Collection",
+      "url": "https://kuh.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Kannada Sahitya Ranga",
+      "url": "https://kannadasahityaranga.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Lalitakala Academy Books",
+      "url": "https://lalitakale.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Shilpakala Academy Books",
+      "url": "https://shilpakale.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Archaeology Department Collection",
+      "url": "https://archaeology.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Dharmathadka Library Collection",
+      "url": "https://dharmathadka.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "SSACC College Library Collection",
+      "url": "https://ssacc.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Siddhaganga Magazine Archive",
+      "url": "https://siddhaganga.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "CFTR Archive",
+      "url": "https://cftri.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Arebashe Academy Collection",
+      "url": "https://arebashe.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Panchama Sanchaya",
+      "url": "https://panchama.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Woodey P. Krishna Collection",
+      "url": "https://woodeypkrishna.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "H. D. Chandrappa Gowda Collection",
+      "url": "https://hdc.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Sochara Health Resources",
+      "url": "https://sochara.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Konkani Books Sanchaya",
+      "url": "https://konkani.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Odia Books Sanchaya",
+      "url": "https://odia.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Sindhi Books Sanchaya",
+      "url": "https://sindhi.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Tulu Books Sanchaya",
+      "url": "https://tulu.sanchaya.net",
+      "publish": false,
+      "verification": "pending"
+    },
+    {
+      "name": "Sanchaya Website",
+      "url": "https://sanchaya.org",
+      "publish": false,
+      "verification": "pending"
+    }
+  ]
+}
