@@ -1,0 +1,18 @@
+---
+const {lang} = Astro.props;
+const kn = lang === 'kn';
+const base = import.meta.env.BASE_URL.replace(/\/$/,'');
+const t = kn ? {skip:'ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ',title:'ಸಂಚಯ',heading:'ಕನ್ನಡದ ಡಿಜಿಟಲ್ ಜಗತ್ತು',intro:'ಕನ್ನಡ ಸಾಹಿತ್ಯ, ಭಾಷಾ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಡಿಜಿಟಲ್ ಸಂಗ್ರಹಗಳಿಗಾಗಿ ಸಂಚಯದ ಹೊಸ ಜಾಲತಾಣ.',notice:'ಇದು ಅಭಿವೃದ್ಧಿಯಲ್ಲಿರುವ ಜಾಲತಾಣ. ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ ಮತ್ತು ಹಳೆಯ ವಿಷಯಗಳ ವರ್ಗಾವಣೆ ಇನ್ನೂ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ.',legacy:'ಈಗಿನ ಸಂಚಯ ಜಾಲತಾಣ',catalog:'ಯೋಜನೆಗಳ ಸೂಚಿ',sections:['ಸಾಹಿತ್ಯ','ಭಾಷಾ ತಂತ್ರಜ್ಞಾನ','ಡಿಜಿಟಲ್ ಸಂಗ್ರಹಗಳು']} : {skip:'Skip to main content',title:'Sanchaya',heading:'A digital world for Kannada',intro:'A new portal for Kannada literature, language technology and digital collections.',notice:'Development preview. Project verification and historical content migration are incomplete.',legacy:'Current Sanchaya website',catalog:'Resource directory',sections:['Literature','Language technology','Digital collections']};
+---
+<!doctype html>
+<html lang={lang}>
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{t.title}</title><meta name="description" content={t.intro}/><link rel="alternate" hreflang="kn" href={base+'/'} /><link rel="alternate" hreflang="en" href={base+'/en/'} /></head>
+<body>
+<a class="skip" href="#main">{t.skip}</a>
+<header><a class="brand" href={base+'/'}>ಸಂಚಯ <span lang="en">Sanchaya</span></a><nav aria-label={kn?'ಭಾಷೆ':'Language'}><a lang="kn" href={base+'/'} aria-current={kn?'page':undefined}>ಕನ್ನಡ</a><a lang="en" href={base+'/en/'} aria-current={!kn?'page':undefined}>English</a></nav></header>
+<main id="main"><section class="hero"><h1>{t.heading}</h1><p>{t.intro}</p><a href="https://sanchaya.org/">{t.legacy}</a></section><p class="notice">{t.notice}</p><section class="topics" aria-label={kn?'ವಿಷಯಗಳು':'Topics'}>{t.sections.map(s=><article><h2>{s}</h2></article>)}</section><p><a href="https://sanchaya.page/">{t.catalog}</a></p></main>
+<footer>ಸಂಚಯ · Sanchaya</footer>
+</body></html>
+<style>
+:global(*){box-sizing:border-box}:global(body){margin:0;background:#faf7ef;color:#172c45;font:1.1rem/1.8 "Noto Sans Kannada",system-ui,sans-serif}:global(a){color:inherit;text-underline-offset:.2em}:global(a:focus-visible){outline:3px solid #a85d00;outline-offset:5px}header,footer,main{padding:1.5rem max(5vw,calc((100vw - 1120px)/2))}header{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid #c9c6bd}.brand{font-weight:700;text-decoration:none}nav{display:flex;gap:1rem}.hero{background:#172c45;color:#fff;padding:clamp(2rem,7vw,5rem);border-radius:1rem}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.4;margin:0}.hero p{max-width:42rem}.notice{border-left:4px solid #a85d00;padding:1rem}.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}.topics article{padding:1.5rem;border:1px solid #c9c6bd;border-radius:.6rem}h2{font-size:1.3rem}.skip{position:absolute;left:1rem;top:-10rem}.skip:focus{top:0;background:white;padding:1rem;z-index:10}@media(prefers-color-scheme:dark){:global(body){background:#142235;color:#f9f5eb}.hero{background:#233b58}}
+</style>
