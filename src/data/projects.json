@@ -1,0 +1,56 @@
+[
+  {
+    "id": "vachana",
+    "url": "https://vachana.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "fonts",
+    "url": "https://fonts.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "panchama",
+    "url": "https://panchama.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "radio",
+    "url": "https://radio.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "tv",
+    "url": "https://tv.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "pada",
+    "url": "https://pada.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "pustaka",
+    "url": "https://pustaka.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "world",
+    "url": "https://world.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  },
+  {
+    "id": "converter",
+    "url": "https://converter.sanchaya.net/",
+    "publish": false,
+    "verification": "pending"
+  }
+]
