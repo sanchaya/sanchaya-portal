@@ -1,0 +1,16 @@
+---
+import registry from '../data/projects.json';
+const {lang} = Astro.props;
+const kn = lang === 'kn';
+const base = import.meta.env.BASE_URL.replace(/\/$/,'');
+const projects = registry.filter(p => p.publish === true && p.verification === 'verified');
+---
+<!doctype html>
+<html lang={lang}><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{kn?'ಯೋಜನೆಗಳು':'Projects'} | Sanchaya</title></head>
+<body><header><a href={base+(kn?'/':'/en/')}>{kn?'ಸಂಚಯ ಮುಖಪುಟ':'Sanchaya home'}</a><nav aria-label={kn?'ಭಾಷೆ':'Language'}><a lang="kn" href={base+'/projects/'}>ಕನ್ನಡ</a> · <a lang="en" href={base+'/en/projects/'}>English</a></nav></header>
+<main id="main"><h1>{kn?'ಸಂಚಯದ ಯೋಜನೆಗಳು':'Sanchaya projects'}</h1><p>{kn?'ಸಾಹಿತ್ಯ, ಭಾಷಾ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಡಿಜಿಟಲ್ ಸಂಗ್ರಹಗಳು.':'Literature, language technology and digital collections.'}</p>
+{projects.length===0 ? <section><h2>{kn?'ಪರಿಶೀಲನೆ ನಡೆಯುತ್ತಿದೆ':'Verification in progress'}</h2><p>{kn?'ಪರಿಶೀಲಿಸಿದ ಯೋಜನೆಗಳನ್ನು ಇಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗುವುದು. ಸದ್ಯಕ್ಕೆ ಈಗಿನ ಸಂಪನ್ಮೂಲ ಸೂಚಿಯನ್ನು ನೋಡಿ.':'Reviewed projects will appear here. In the meantime, explore the existing resource directory.'}</p><a href="https://sanchaya.page/">{kn?'ಸಂಪನ್ಮೂಲ ಸೂಚಿ':'Browse Sanchaya.page'}</a></section> : <ul>{projects.map(p=><li><a href={p.url}>{p.id}</a></li>)}</ul>}
+</main><footer><a href="https://sanchaya.org/">Sanchaya.org</a></footer></body></html>
+<style>
+:global(*){box-sizing:border-box}:global(body){margin:0;background:#faf7ef;color:#172c45;font:1.1rem/1.8 "Noto Sans Kannada",system-ui,sans-serif}:global(a){color:inherit;text-underline-offset:.2em}:global(a:focus-visible){outline:3px solid #b77a28;outline-offset:4px}header,main,footer{max-width:1120px;margin:auto;padding:1.5rem clamp(1rem,5vw,3rem)}header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-bottom:1px solid #d5d0c4}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.4}section{padding:2rem;border:1px solid #d5d0c4;border-radius:.75rem}footer{border-top:1px solid #d5d0c4}@media(prefers-color-scheme:dark){:global(body){background:#142235;color:#f9f5eb}}
+</style>
