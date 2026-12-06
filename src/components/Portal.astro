@@ -18,7 +18,7 @@ const home = base + (kn ? '/' : '/en/');
 <main id="main" class="wrap">
 <section class="hero" id="about"><div><p class="eyebrow">{t.eyebrow}</p><h1>{t.heading}</h1><p class="intro">{t.intro}</p><div class="actions"><a class="primary" href="#explore">{t.explore} →</a><a class="secondary" href="https://sanchaya.org/">{t.legacy}</a></div></div><div class="motif" aria-hidden="true">ಅ<br/>ಆ <span>ಇ</span></div></section>
 <p class="notice">{t.notice}</p>
-<section id="explore"><div class="sectionhead"><h2>{t.topics}</h2><a href="https://sanchaya.page/">{t.catalog} →</a></div><div class="topics">{t.cards.map(([name,description],i)=><article><span class="number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><h3>{name}</h3><p>{description}</p></article>)}</div></section>
+<section id="explore"><div class="sectionhead"><h2>{t.topics}</h2><a href={home+"projects/"}>{kn?"ಯೋಜನೆಗಳು":"Projects"} →</a></div><div class="topics">{t.cards.map(([name,description],i)=><article><span class="number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><h3>{name}</h3><p>{description}</p></article>)}</div></section>
 <section class="join" id="contribute"><div><h2>{t.join}</h2><p>{t.joinText}</p></div><a class="secondary" href="https://github.com/sanchaya">{t.source} →</a></section>
 </main><footer class="wrap"><strong>ಸಂಚಯ · Sanchaya</strong><a href="https://sanchaya.org/">{t.legacy}</a><a href="https://sanchaya.page/">{t.catalog}</a></footer>
 </body></html>
