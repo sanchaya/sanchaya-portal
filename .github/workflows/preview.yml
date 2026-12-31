@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: sanchaya/sanchaya.org
-          ref: dc7ad6cd3493a169ce5c69a9cddf798d8148ec22
+          ref: 7843b4a7f69ea4a86adb6f6c19fabfb7cda871f6
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
